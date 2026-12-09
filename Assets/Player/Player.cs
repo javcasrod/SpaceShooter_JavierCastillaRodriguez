@@ -10,13 +10,16 @@ public class TwinBee : MonoBehaviour
     [SerializeField] private GameObject gameOverPanel;
     private bool isGameOver = false;
 
+    [Header("Pause")]
+    [SerializeField] private Pause pauseMenu;
+
     [Header("Shot")]
     [SerializeField] GameObject shotPrefab;
     [SerializeField] Transform shotPosition;
 
-
     [Header("InputActions")]
     [SerializeField] InputActionReference move;
+    [SerializeField] InputActionReference pause;
     [Space()]
     [SerializeField] InputActionReference shot;
     [SerializeField] InputActionReference bomb;
@@ -29,12 +32,15 @@ public class TwinBee : MonoBehaviour
     private void OnEnable()
     {
         move.action.Enable();
+        pause.action.Enable();
         shot.action.Enable();
         bomb.action.Enable();
 
         move.action.started += OnMove;
         move.action.performed += OnMove;
         move.action.canceled += OnMove;
+
+        pause.action.performed += OnPause;
 
         shot.action.started += OnShot;
     }
@@ -70,12 +76,15 @@ public class TwinBee : MonoBehaviour
     private void OnDisable()
     {
         move.action.Disable();
+        pause.action.Disable();
         shot.action.Disable();
         bomb.action.Disable();
 
         move.action.started -= OnMove;
         move.action.performed -= OnMove;
         move.action.canceled -= OnMove;
+
+        pause.action.performed -= OnPause;
 
         shot.action.started -= OnShot;
     }
@@ -84,6 +93,13 @@ public class TwinBee : MonoBehaviour
     private void OnMove(InputAction.CallbackContext ctx)
     {
         rawMovement = ctx.ReadValue<Vector2>();
+    }
+
+    private void OnPause(InputAction.CallbackContext ctx)
+    {
+        if (isGameOver) return;
+
+        pauseMenu.TogglePause();
     }
 
     bool mustShot = false;
@@ -104,7 +120,6 @@ public class TwinBee : MonoBehaviour
         if (lifes <= 0)
         {
             GameOver();
-
         }
     }
 
@@ -114,4 +129,5 @@ public class TwinBee : MonoBehaviour
         Time.timeScale = 0f;
         gameOverPanel.SetActive(true);
     }
+
 }

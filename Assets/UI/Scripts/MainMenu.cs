@@ -3,14 +3,12 @@ using UnityEngine.SceneManagement;
 
 public class MainMenu : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     public void StartGame()
     {
         Time.timeScale = 1f;
         SceneManager.LoadScene("Game");
     }
 
-    // Update is called once per frame
     public void ExitGame()
     {
         Application.Quit();
