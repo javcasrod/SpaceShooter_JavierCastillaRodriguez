@@ -55,7 +55,12 @@ public class TwinBee : MonoBehaviour
 
     private void FixedUpdate()
     {
-        transform.position += (Vector3)(rawMovement * 7f) * Time.deltaTime;
+        Vector3 movement = (Vector3)(rawMovement * 7f) * Time.deltaTime;
+        
+        transform.position += movement;
+        float xClamped = Mathf.Clamp(transform.position.x, -8.5f, 8.5f);
+        float yClamped = Mathf.Clamp(transform.position.y, -4.5f, 4.5f);
+        transform.position = new Vector3(xClamped, yClamped, 0);
     }
 
     private void OnDisable()
