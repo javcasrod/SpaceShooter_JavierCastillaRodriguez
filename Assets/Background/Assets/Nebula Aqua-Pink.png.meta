@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 71b4a6b7246c98347b4a8a8e9807b92b
+guid: d201d872e549bda46b5718d0fb32c2a7
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3884367748739364524
-    second: frontImage_0
+      213: -3433344120070887051
+    second: Nebula Aqua-Pink_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -128,13 +128,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: frontImage_0
+      name: Nebula Aqua-Pink_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 2048
-        height: 2048
+        width: 4096
+        height: 4096
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -143,8 +143,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ca6f79023eb08e530800000000000000
-      internalID: 3884367748739364524
+      spriteID: 579af73a6bf4a50d0800000000000000
+      internalID: -3433344120070887051
       vertices: []
       indices: 
       edges: []
@@ -163,7 +163,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      frontImage_0: 3884367748739364524
+      Nebula Aqua-Pink_0: -3433344120070887051
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 5931a9076cdcf994d8790645b350af70
+guid: 565bab68bbed61545a5f1d940c082893
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -1130206868349859388
-    second: upImage #102793_0
+      213: 199257727535855919
+    second: Nebula Red_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -128,13 +128,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: upImage #102793_0
+      name: Nebula Red_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 2048
-        height: 2048
+        width: 4096
+        height: 4096
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -143,8 +143,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4c9cc4167d2b050f0800000000000000
-      internalID: -1130206868349859388
+      spriteID: f29b684f8d7e3c200800000000000000
+      internalID: 199257727535855919
       vertices: []
       indices: 
       edges: []
@@ -163,7 +163,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      upImage #102793_0: -1130206868349859388
+      Nebula Red_0: 199257727535855919
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
