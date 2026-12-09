@@ -2,7 +2,7 @@ using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-public class TwinBee : MonoBehaviour
+public class Player : MonoBehaviour
 {
     [SerializeField] int lifes;
 
@@ -16,6 +16,9 @@ public class TwinBee : MonoBehaviour
     [Header("Shot")]
     [SerializeField] GameObject shotPrefab;
     [SerializeField] Transform shotPosition;
+
+    [Header("PowerUps")]
+    public bool hasShield = false;
 
     [Header("InputActions")]
     [SerializeField] InputActionReference move;
@@ -115,7 +118,13 @@ public class TwinBee : MonoBehaviour
         if (other.gameObject.CompareTag("EnemyShot") || other.gameObject.CompareTag("Enemy"))
         {
             Destroy(other.gameObject);
-            lifes -= 1;
+            if (hasShield)
+            {
+                hasShield = false;
+            } else
+            {
+                lifes -= 1;
+            }
         }  
         if (lifes <= 0)
         {
