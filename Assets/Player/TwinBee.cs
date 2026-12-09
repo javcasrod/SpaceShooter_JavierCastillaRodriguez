@@ -6,6 +6,10 @@ public class TwinBee : MonoBehaviour
 {
     [SerializeField] int lifes;
 
+    [Header("GameOver")]
+    [SerializeField] private GameObject gameOverPanel;
+    private bool isGameOver = false;
+
     [Header("Shot")]
     [SerializeField] GameObject shotPrefab;
     [SerializeField] Transform shotPosition;
@@ -90,6 +94,8 @@ public class TwinBee : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
+        if (isGameOver) return;
+
         if (other.gameObject.CompareTag("EnemyShot") || other.gameObject.CompareTag("Enemy"))
         {
             Destroy(other.gameObject);
@@ -97,7 +103,15 @@ public class TwinBee : MonoBehaviour
         }  
         if (lifes <= 0)
         {
-            Destroy(this.gameObject);
+            GameOver();
+
         }
+    }
+
+    private void GameOver()
+    {
+        isGameOver = true;
+        Time.timeScale = 0f;
+        gameOverPanel.SetActive(true);
     }
 }
