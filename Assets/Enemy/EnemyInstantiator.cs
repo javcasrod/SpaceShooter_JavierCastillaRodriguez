@@ -5,8 +5,6 @@ public class EnemyInstantiator : MonoBehaviour
 {
     [SerializeField] GameObject enemyPrefab;
 
-    [SerializeField] Transform topLeft;
-    [SerializeField] Transform bottomRigt;
     void Start()
     {
         StartCoroutine(InstantiateCoroutine());
@@ -16,12 +14,10 @@ public class EnemyInstantiator : MonoBehaviour
     {
         while (true)
         {
-            yield return new WaitForSeconds(3f);
+            yield return new WaitForSeconds(2f);
 
-            float randX = Random.Range(topLeft.position.x, bottomRigt.position.x);
-            float randY = Random.Range(topLeft.position.y, bottomRigt.position.y);
-
-            Vector3 instantiationPosition = new Vector3(randX, randY, 0f);
+            float randX = Random.Range(-8.5f, 7.5f);
+            Vector3 instantiationPosition = new Vector3(randX,transform.position.y , 0f);
 
             Instantiate(enemyPrefab, instantiationPosition, Quaternion.identity);
         }

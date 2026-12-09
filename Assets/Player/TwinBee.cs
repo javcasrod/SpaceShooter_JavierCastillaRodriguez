@@ -4,6 +4,8 @@ using UnityEngine.InputSystem;
 
 public class TwinBee : MonoBehaviour
 {
+    [SerializeField] int lifes;
+
     [Header("Shot")]
     [SerializeField] GameObject shotPrefab;
     [SerializeField] Transform shotPosition;
@@ -53,7 +55,7 @@ public class TwinBee : MonoBehaviour
 
     private void FixedUpdate()
     {
-        transform.position += (Vector3)(rawMovement * 10f) * Time.deltaTime;
+        transform.position += (Vector3)(rawMovement * 7f) * Time.deltaTime;
     }
 
     private void OnDisable()
@@ -79,5 +81,18 @@ public class TwinBee : MonoBehaviour
     private void OnShot(InputAction.CallbackContext obj)
     {
         mustShot = true;
+    }
+
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.gameObject.CompareTag("EnemyShot") || other.gameObject.CompareTag("Enemy"))
+        {
+            Destroy(other.gameObject);
+            lifes -= 1;
+        }  
+        if (lifes <= 0)
+        {
+            Destroy(this.gameObject);
+        }
     }
 }
