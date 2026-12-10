@@ -3,12 +3,12 @@ using UnityEngine;
 
 public class EnemyBase : MonoBehaviour
 {
-    [SerializeField] private float speed = -3f;
+    [SerializeField] protected float speed = -3f;
     [SerializeField] protected float lifetime = 3f;
 
     [Header("Shot")]
-    [SerializeField] GameObject shotPrefab;
-    [SerializeField] GameObject spawnPoint;
+    [SerializeField] protected GameObject shotPrefab;
+    [SerializeField] protected GameObject spawnPoint;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
