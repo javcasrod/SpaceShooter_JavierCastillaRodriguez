@@ -1,10 +1,13 @@
+using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class Player : MonoBehaviour
 {
-    [SerializeField] int lifes;
+    [Header("Lifes")]
+    [SerializeField] public int lifes;
+    [SerializeField] private TextMeshProUGUI lifesText;
 
     [Header("GameOver")]
     [SerializeField] private GameObject gameOverPanel;
@@ -59,6 +62,7 @@ public class Player : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        lifesText.text = "Vidas: " + lifes;
         if (mustShot)
         {
             mustShot = false;
