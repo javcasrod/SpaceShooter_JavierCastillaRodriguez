@@ -89,6 +89,7 @@ MonoBehaviour:
   lifetime: 10
   shotPrefab: {fileID: 3880302871624217833, guid: b7a6c4944820e2847877f5a414a1b203, type: 3}
   spawnPoint: {fileID: 4182194104543364043}
+  canShot: 1
 --- !u!50 &8747706541504559188
 Rigidbody2D:
   serializedVersion: 5

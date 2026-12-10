@@ -12,7 +12,7 @@ public class EnemyBase : MonoBehaviour
     [SerializeField] protected bool canShot = true;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    protected virtual void Start()
     {
         if (lifetime > 0)
         {
@@ -46,7 +46,7 @@ public class EnemyBase : MonoBehaviour
         }
     }
 
-    IEnumerator SpawnShots()
+    protected virtual IEnumerator SpawnShots()
     {
         yield return new WaitForSeconds(0.5f);
         while (true)
