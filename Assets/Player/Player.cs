@@ -1,3 +1,4 @@
+using System.Collections;
 using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
@@ -19,10 +20,14 @@ public class Player : MonoBehaviour
     [Header("Shot")]
     [SerializeField] GameObject shotPrefab;
     [SerializeField] Transform shotPosition;
+    [SerializeField] private float shotCooldown = 0.3f;
+    private float nextShotTime = 0f;
 
     [Header("PowerUps")]
     public bool hasShield = false;
     public int pierceShots = 0;
+    public bool hasMultishot = false;
+    [SerializeField] private float multishotDuration = 4f;
 
     [Header("InputActions")]
     [SerializeField] InputActionReference move;
@@ -66,11 +71,20 @@ public class Player : MonoBehaviour
         if (mustShot)
         {
             mustShot = false;
-            GameObject newShot = Instantiate(shotPrefab, shotPosition.position, Quaternion.identity);
-            if (pierceShots > 0)
+            if (hasMultishot)
             {
-                newShot.GetComponent<Shot>().SetPiercing(true);
-                pierceShots -= 1;
+                Instantiate(shotPrefab, shotPosition.position, Quaternion.Euler(0,0,20));
+                Instantiate(shotPrefab, shotPosition.position, Quaternion.identity);
+                Instantiate(shotPrefab, shotPosition.position, Quaternion.Euler(0,0,-20));
+            }
+            else 
+            { 
+                GameObject newShot = Instantiate(shotPrefab, shotPosition.position, Quaternion.identity);
+                if (pierceShots > 0)
+                {
+                    newShot.GetComponent<Shot>().SetPiercing(true);
+                    pierceShots -= 1;
+                }
             }
         }
     }
@@ -117,7 +131,11 @@ public class Player : MonoBehaviour
     bool mustShot = false;
     private void OnShot(InputAction.CallbackContext obj)
     {
-        mustShot = true;
+        if (Time.time >= nextShotTime)
+        {
+            mustShot = true;
+            nextShotTime = Time.time + shotCooldown;
+        }
     }
 
     private void OnTriggerEnter2D(Collider2D other)
@@ -144,6 +162,19 @@ public class Player : MonoBehaviour
     public void ActivatePierce()
     {
         pierceShots = 3;
+    }
+
+    public void ActivateMultishot()
+    {
+        StopCoroutine(nameof(MultiShotTimer));
+        StartCoroutine(MultiShotTimer());
+    }
+
+    IEnumerator MultiShotTimer()
+    {
+        hasMultishot = true;
+        yield return new WaitForSeconds(multishotDuration);
+        hasMultishot = false;
     }
 
     private void GameOver()
