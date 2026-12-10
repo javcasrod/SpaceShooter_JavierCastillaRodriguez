@@ -27,8 +27,15 @@ public class Enemy : MonoBehaviour
     {
         if (other.gameObject.CompareTag("PlayerShot"))
         {
-            Destroy(other.gameObject);
-            Destroy(this.gameObject);
+            Shot shot = other.GetComponent<Shot>();
+            if (shot.isPiercing)
+            {
+                Destroy(this.gameObject);
+            } else
+            {
+                Destroy(other.gameObject);
+                Destroy(this.gameObject);
+            }
         }
     }
 

@@ -128,7 +128,7 @@
                 {
                     "name": "",
                     "id": "9e57daf8-ce7e-4126-8bab-2c3cc7ecbf28",
-                    "path": "<Mouse>/leftButton",
+                    "path": "<Keyboard>/space",
                     "interactions": "",
                     "processors": "",
                     "groups": "",

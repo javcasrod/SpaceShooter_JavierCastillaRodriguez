@@ -19,6 +19,7 @@ public class Player : MonoBehaviour
 
     [Header("PowerUps")]
     public bool hasShield = false;
+    public int pierceShots = 0;
 
     [Header("InputActions")]
     [SerializeField] InputActionReference move;
@@ -61,9 +62,13 @@ public class Player : MonoBehaviour
         if (mustShot)
         {
             mustShot = false;
-            Instantiate(shotPrefab, shotPosition.position, Quaternion.identity);
+            GameObject newShot = Instantiate(shotPrefab, shotPosition.position, Quaternion.identity);
+            if (pierceShots > 0)
+            {
+                newShot.GetComponent<Shot>().SetPiercing(true);
+                pierceShots -= 1;
+            }
         }
-        // transform.position += (Vector3)(rawMovement * 10f) * Time.deltaTime;
     }
 
     private void FixedUpdate()
@@ -130,6 +135,11 @@ public class Player : MonoBehaviour
         {
             GameOver();
         }
+    }
+
+    public void ActivatePierce()
+    {
+        pierceShots = 3;
     }
 
     private void GameOver()
