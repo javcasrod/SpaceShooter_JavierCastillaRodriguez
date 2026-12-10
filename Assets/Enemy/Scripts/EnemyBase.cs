@@ -1,10 +1,10 @@
 using System.Collections;
 using UnityEngine;
 
-public class Enemy : MonoBehaviour
+public class EnemyBase : MonoBehaviour
 {
     [SerializeField] private float speed = -3f;
-    [SerializeField] private float lifetime = 3f;
+    [SerializeField] protected float lifetime = 3f;
 
     [Header("Shot")]
     [SerializeField] GameObject shotPrefab;
@@ -13,7 +13,10 @@ public class Enemy : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        Destroy(gameObject, lifetime);
+        if (lifetime > 0)
+        {
+            Destroy(gameObject, lifetime);
+        }
         StartCoroutine(SpawnShots());
     }
 

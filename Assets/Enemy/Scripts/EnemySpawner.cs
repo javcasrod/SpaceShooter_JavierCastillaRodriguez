@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class EnemyInstantiator : MonoBehaviour
 {
-    [SerializeField] GameObject enemyPrefab;
+    [SerializeField] GameObject[] enemyPrefabs;
 
     void Start()
     {
@@ -16,10 +16,12 @@ public class EnemyInstantiator : MonoBehaviour
         {
             yield return new WaitForSeconds(2f);
 
-            float randX = Random.Range(-8.5f, 7.5f);
-            Vector3 instantiationPosition = new Vector3(randX,transform.position.y , 0f);
+            int randIndex = Random.Range(0, enemyPrefabs.Length);
 
-            Instantiate(enemyPrefab, instantiationPosition, Quaternion.identity);
+            float randX = Random.Range(-8.5f, 7.5f);
+            Vector3 instantiationPosition = new Vector3(randX, transform.position.y, 0f);
+
+            Instantiate(enemyPrefabs[randIndex], instantiationPosition, Quaternion.identity);
         }
     }
 }
