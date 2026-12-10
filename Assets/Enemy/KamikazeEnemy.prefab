@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &2359317388596407550
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 840511975098673862, guid: 291ed5b87e457a34fb73e9719bce9e03, type: 3}
+      propertyPath: m_Name
+      value: KamikazeEnemy
+      objectReference: {fileID: 0}
+    - target: {fileID: 840511975098673862, guid: 291ed5b87e457a34fb73e9719bce9e03, type: 3}
+      propertyPath: m_TagString
+      value: KamikazeEnemy
+      objectReference: {fileID: 0}
+    - target: {fileID: 2185467622330768996, guid: 291ed5b87e457a34fb73e9719bce9e03, type: 3}
+      propertyPath: m_Color.b
+      value: 0.05098041
+      objectReference: {fileID: 0}
+    - target: {fileID: 2185467622330768996, guid: 291ed5b87e457a34fb73e9719bce9e03, type: 3}
+      propertyPath: m_Color.g
+      value: 0.89411765
+      objectReference: {fileID: 0}
+    - target: {fileID: 2185467622330768996, guid: 291ed5b87e457a34fb73e9719bce9e03, type: 3}
+      propertyPath: m_Color.r
+      value: 0.3097515
+      objectReference: {fileID: 0}
+    - target: {fileID: 8088212258888356088, guid: 291ed5b87e457a34fb73e9719bce9e03, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8088212258888356088, guid: 291ed5b87e457a34fb73e9719bce9e03, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8088212258888356088, guid: 291ed5b87e457a34fb73e9719bce9e03, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8088212258888356088, guid: 291ed5b87e457a34fb73e9719bce9e03, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8088212258888356088, guid: 291ed5b87e457a34fb73e9719bce9e03, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8088212258888356088, guid: 291ed5b87e457a34fb73e9719bce9e03, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8088212258888356088, guid: 291ed5b87e457a34fb73e9719bce9e03, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8088212258888356088, guid: 291ed5b87e457a34fb73e9719bce9e03, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8088212258888356088, guid: 291ed5b87e457a34fb73e9719bce9e03, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8088212258888356088, guid: 291ed5b87e457a34fb73e9719bce9e03, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6068647056350874047, guid: 291ed5b87e457a34fb73e9719bce9e03, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 840511975098673862, guid: 291ed5b87e457a34fb73e9719bce9e03, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8848840875327419113}
+  m_SourcePrefab: {fileID: 100100000, guid: 291ed5b87e457a34fb73e9719bce9e03, type: 3}
+--- !u!1 &1925246831973543733 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4182194104543364043, guid: 291ed5b87e457a34fb73e9719bce9e03, type: 3}
+  m_PrefabInstance: {fileID: 2359317388596407550}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &3105200718702118456 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 840511975098673862, guid: 291ed5b87e457a34fb73e9719bce9e03, type: 3}
+  m_PrefabInstance: {fileID: 2359317388596407550}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &8848840875327419113
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3105200718702118456}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa0fa4ccf7a27044e981b4f14fdad9d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::KamikazeEnemy
+  speed: -10
+  lifetime: 10
+  shotPrefab: {fileID: 3880302871624217833, guid: b7a6c4944820e2847877f5a414a1b203, type: 3}
+  spawnPoint: {fileID: 1925246831973543733}
+  canShot: 0
+  horizontalSpeed: -5
+  changeDirectionTime: 0.2

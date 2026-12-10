@@ -145,7 +145,8 @@ public class Player : MonoBehaviour
     {
         if (isGameOver) return;
 
-        if (other.gameObject.CompareTag("EnemyShot") || other.gameObject.CompareTag("Enemy"))
+        if (other.gameObject.CompareTag("EnemyShot") || other.gameObject.CompareTag("Enemy") 
+            || other.gameObject.CompareTag("KamikazeEnemy"))
         {
             Destroy(other.gameObject);
             if (hasShield)
@@ -153,9 +154,10 @@ public class Player : MonoBehaviour
                 hasShield = false;
             } else
             {
-                lifes --;
+                lifes -= other.CompareTag("KamikazeEnemy") ? 2 : 1;
             }
-        }  
+        }
+
         if (lifes <= 0)
         {
             GameOver();

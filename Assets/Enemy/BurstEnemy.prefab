@@ -96,10 +96,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BurstEnemy
   speed: -1
-  lifetime: 3
+  lifetime: 10
   shotPrefab: {fileID: 3880302871624217833, guid: b7a6c4944820e2847877f5a414a1b203, type: 3}
   spawnPoint: {fileID: 6469122534980589165}
-  shotPrefab: {fileID: 0}
-  spawnPoint: {fileID: 0}
+  canShot: 1
   shotInterval: 0.15
   burstCooldown: 4
