@@ -1,13 +1,12 @@
 using System.Collections;
 using TMPro;
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class Player : MonoBehaviour
 {
     [Header("Lifes")]
-    [SerializeField] public int lifes;
+    [SerializeField] public int lifes = 3;
     [SerializeField] private TextMeshProUGUI lifesText;
 
     [Header("GameOver")]
@@ -57,11 +56,10 @@ public class Player : MonoBehaviour
         shot.action.started += OnShot;
     }
 
-
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+
     }
 
     // Update is called once per frame
@@ -71,21 +69,7 @@ public class Player : MonoBehaviour
         if (mustShot)
         {
             mustShot = false;
-            if (hasMultishot)
-            {
-                Instantiate(shotPrefab, shotPosition.position, Quaternion.Euler(0,0,20));
-                Instantiate(shotPrefab, shotPosition.position, Quaternion.identity);
-                Instantiate(shotPrefab, shotPosition.position, Quaternion.Euler(0,0,-20));
-            }
-            else 
-            { 
-                GameObject newShot = Instantiate(shotPrefab, shotPosition.position, Quaternion.identity);
-                if (pierceShots > 0)
-                {
-                    newShot.GetComponent<Shot>().SetPiercing(true);
-                    pierceShots -= 1;
-                }
-            }
+            Shot();
         }
     }
 
@@ -138,6 +122,25 @@ public class Player : MonoBehaviour
         }
     }
 
+    private void Shot()
+    {
+        if (hasMultishot)
+        {
+            Instantiate(shotPrefab, shotPosition.position, Quaternion.Euler(0, 0, 20));
+            Instantiate(shotPrefab, shotPosition.position, Quaternion.identity);
+            Instantiate(shotPrefab, shotPosition.position, Quaternion.Euler(0, 0, -20));
+        }
+        else
+        {
+            GameObject newShot = Instantiate(shotPrefab, shotPosition.position, Quaternion.identity);
+            if (pierceShots > 0)
+            {
+                newShot.GetComponent<Shot>().SetPiercing(true);
+                pierceShots -= 1;
+            }
+        }
+    }
+
     private void OnTriggerEnter2D(Collider2D other)
     {
         if (isGameOver) return;
@@ -150,7 +153,7 @@ public class Player : MonoBehaviour
                 hasShield = false;
             } else
             {
-                lifes -= 1;
+                lifes --;
             }
         }  
         if (lifes <= 0)

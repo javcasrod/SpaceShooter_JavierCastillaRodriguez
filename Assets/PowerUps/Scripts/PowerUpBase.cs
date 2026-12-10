@@ -20,13 +20,16 @@ public class PowerUp : MonoBehaviour
     {
         if (other.gameObject.CompareTag("Player"))
         {
-            ApplyPowerUp(other.gameObject);
-            Destroy(this.gameObject);
+            PowerUpInventory inventory = other.GetComponent<PowerUpInventory>();
+            if (inventory != null && TryStorePowerUp(inventory))
+            {
+                Destroy(this.gameObject);
+            }
         }
     }
 
-    protected virtual void ApplyPowerUp(GameObject character)
+    protected virtual bool TryStorePowerUp(PowerUpInventory inventory)
     {
-
+        return false;
     }
 }

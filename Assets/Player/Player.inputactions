@@ -3,7 +3,7 @@
     "name": "Player",
     "maps": [
         {
-            "name": "TwinBee",
+            "name": "Player",
             "id": "9b018b1b-595f-4dd3-a9ee-687a46033c54",
             "actions": [
                 {
@@ -40,6 +40,46 @@
                     "name": "PauseGame",
                     "type": "Button",
                     "id": "f9dd2e96-407f-4f7c-acdf-c7354eb70f85",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "ShieldPowerUp",
+                    "type": "Button",
+                    "id": "41a94f4f-d49e-4146-983f-b153fb18e010",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "PiercePowerUp",
+                    "type": "Button",
+                    "id": "b76e6267-745a-4ffd-8de5-ad83e63c959d",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "HealPowerUp",
+                    "type": "Button",
+                    "id": "57f99ebc-5961-4e72-b785-9081fdc0ebd3",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "MultishotPowerUp",
+                    "type": "Button",
+                    "id": "b903246f-ac39-4324-9562-2b96b2ef2e35",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -177,6 +217,94 @@
                     "processors": "",
                     "groups": "",
                     "action": "PauseGame",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "282b4972-1be1-4678-a0b5-b36289bcd84a",
+                    "path": "<Keyboard>/1",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "ShieldPowerUp",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "04466990-f568-4c82-a233-084e2e83d5b5",
+                    "path": "<Keyboard>/numpad1",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "ShieldPowerUp",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "b6543468-d442-4b5b-8f26-fb26db4b6cff",
+                    "path": "<Keyboard>/2",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "PiercePowerUp",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "7324eca1-b37b-46ac-a418-9b4f120439fc",
+                    "path": "<Keyboard>/numpad2",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "PiercePowerUp",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "c717faf7-3bf9-4316-b63d-9e55927bb924",
+                    "path": "<Keyboard>/3",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "HealPowerUp",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "220a1af1-4593-4213-984e-e46a8aaf1c7d",
+                    "path": "<Keyboard>/numpad3",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "HealPowerUp",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "2982b2f0-fae7-4e4f-b3a2-331bdd95cded",
+                    "path": "<Keyboard>/4",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "MultishotPowerUp",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "9cebf70b-2efa-496b-91de-e4eef5af8098",
+                    "path": "<Keyboard>/numpad4",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "MultishotPowerUp",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
