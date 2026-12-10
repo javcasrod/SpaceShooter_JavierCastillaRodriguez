@@ -9,16 +9,28 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1385944668651960936, guid: df4c6dafc444bca4995c3f0319c30107, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 120f11558394d054ba179c57a5e11694, type: 3}
+    - target: {fileID: 1385944668651960936, guid: df4c6dafc444bca4995c3f0319c30107, type: 3}
       propertyPath: m_Color.b
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1385944668651960936, guid: df4c6dafc444bca4995c3f0319c30107, type: 3}
       propertyPath: m_Color.g
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1385944668651960936, guid: df4c6dafc444bca4995c3f0319c30107, type: 3}
       propertyPath: m_Color.r
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3928634543134974438, guid: df4c6dafc444bca4995c3f0319c30107, type: 3}
+      propertyPath: m_Radius
+      value: 0.7569258
+      objectReference: {fileID: 0}
+    - target: {fileID: 3928634543134974438, guid: df4c6dafc444bca4995c3f0319c30107, type: 3}
+      propertyPath: m_Offset.x
+      value: -0.008287925
       objectReference: {fileID: 0}
     - target: {fileID: 6518694237392848007, guid: df4c6dafc444bca4995c3f0319c30107, type: 3}
       propertyPath: m_Name
@@ -64,6 +76,22 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8348686520770449063, guid: df4c6dafc444bca4995c3f0319c30107, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 8348686520770449063, guid: df4c6dafc444bca4995c3f0319c30107, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 8348686520770449063, guid: df4c6dafc444bca4995c3f0319c30107, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 8348686520770449063, guid: df4c6dafc444bca4995c3f0319c30107, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 8658923800173268771, guid: df4c6dafc444bca4995c3f0319c30107, type: 3}
     m_RemovedGameObjects: []
@@ -90,3 +118,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dd307f15ff4bc9849b0c24fefbbcb69a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MultishotPowerUp
+  speed: -3
+  lifetime: 5

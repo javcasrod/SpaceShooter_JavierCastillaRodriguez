@@ -97,6 +97,7 @@ public class PowerUpInventory : MonoBehaviour
     {
         if (shieldStored)
         {
+            player.CancelActivePowerUp();
             player.hasShield = true;
             shieldStored = false;
             UpdateIcons();
@@ -107,6 +108,7 @@ public class PowerUpInventory : MonoBehaviour
     {
         if (pierceStored)
         {
+            player.CancelActivePowerUp();
             player.ActivatePierce();
             pierceStored = false;
             UpdateIcons();
@@ -127,6 +129,7 @@ public class PowerUpInventory : MonoBehaviour
     {
         if (multishotStored)
         {
+            player.CancelActivePowerUp();
             player.ActivateMultishot();
             multishotStored = false;
             UpdateIcons();

@@ -169,15 +169,23 @@ public class Player : MonoBehaviour
 
     public void ActivateMultishot()
     {
-        StopCoroutine(nameof(MultiShotTimer));
-        StartCoroutine(MultiShotTimer());
+        StopCoroutine(nameof(MultishotTimer));
+        StartCoroutine(MultishotTimer());
     }
 
-    IEnumerator MultiShotTimer()
+    IEnumerator MultishotTimer()
     {
         hasMultishot = true;
         yield return new WaitForSeconds(multishotDuration);
         hasMultishot = false;
+    }
+
+    public void CancelActivePowerUp()
+    {
+        hasShield = false;
+        pierceShots = 0;
+        hasMultishot = false;
+        StopCoroutine(nameof(MultishotTimer));
     }
 
     private void GameOver()
