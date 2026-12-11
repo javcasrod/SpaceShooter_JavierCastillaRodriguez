@@ -202,5 +202,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e91dfd90b85486c4a9ffb5ded4bfde42, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PowerUp
-  speed: -3
+  speed: -2
   lifetime: 3

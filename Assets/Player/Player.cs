@@ -154,7 +154,7 @@ public class Player : MonoBehaviour
                 hasShield = false;
             } else
             {
-                lifes -= other.CompareTag("KamikazeEnemy") ? 2 : 1;
+                lifes = Mathf.Max(0, lifes - (other.CompareTag("KamikazeEnemy") ? 2 : 1));
             }
         }
 

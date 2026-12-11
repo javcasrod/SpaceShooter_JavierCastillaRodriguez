@@ -8,7 +8,7 @@ public class BurstEnemy : EnemyBase
     [SerializeField] private float burstCooldown = 4f;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    protected override void Start()
     {
         StartCoroutine(ShootBurst());
     }

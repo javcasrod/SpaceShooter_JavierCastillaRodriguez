@@ -95,10 +95,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ba9febcc56d87c2439dd1574e0d8ca13, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HorizontalEnemy
-  speed: -3
+  speed: -2
   lifetime: 0
   shotPrefab: {fileID: 3880302871624217833, guid: b7a6c4944820e2847877f5a414a1b203, type: 3}
   spawnPoint: {fileID: 5212075448128944669}
+  canShot: 1
   horizontalSpeed: -3
   minX: -8.5
   maxX: 8.5

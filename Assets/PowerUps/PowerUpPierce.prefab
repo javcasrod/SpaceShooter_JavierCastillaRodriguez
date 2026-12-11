@@ -122,5 +122,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54c2a1e07ebf8aa4bbd48ed3405bcbe2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PiercePowerUp
-  speed: -3
+  speed: -2
   lifetime: 5

@@ -37,13 +37,22 @@ public class EnemyBase : MonoBehaviour
             Shot shot = other.GetComponent<Shot>();
             if (shot.isPiercing)
             {
-                Destroy(this.gameObject);
+                Die();
             } else
             {
                 Destroy(other.gameObject);
-                Destroy(this.gameObject);
+                Die();
             }
+        } else if (other.CompareTag("Player"))
+        {
+            Die();
         }
+    }
+
+    private void Die()
+    {
+        LevelManager.Instance?.RegisterEnemyDefeated();
+        Destroy(gameObject);
     }
 
     protected virtual IEnumerator SpawnShots()
