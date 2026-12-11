@@ -101,7 +101,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AimbotEnemy
   speed: -0.5
-  lifetime: 20
+  lifetime: 21
   shotPrefab: {fileID: 2728679134997665016, guid: 7d62f8c14340d8b48807b320bf56e9c7, type: 3}
   spawnPoint: {fileID: 5880509137533488384}
   canShot: 1

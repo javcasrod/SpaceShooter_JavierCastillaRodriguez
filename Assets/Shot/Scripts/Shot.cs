@@ -16,7 +16,7 @@ public class Shot : MonoBehaviour
     // Update is called once per frame
     protected virtual void Update()
     {
-        transform.position += direction * Time.deltaTime * speed;
+        transform.position += transform.up * Time.deltaTime * speed;
     }
 
     public void SetPiercing(bool value)
