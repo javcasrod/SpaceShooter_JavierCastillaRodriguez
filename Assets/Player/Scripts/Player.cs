@@ -24,9 +24,13 @@ public class Player : MonoBehaviour
 
     [Header("PowerUps")]
     public bool hasShield = false;
+    [SerializeField] private GameObject shieldVisual;
     public int pierceShots = 0;
     public bool hasMultishot = false;
+    [SerializeField] private TextMeshProUGUI pierceText;
     [SerializeField] private float multishotDuration = 4f;
+    [SerializeField] private TextMeshProUGUI multishotText;
+    private float multishotTimeRemaining;
 
     [Header("InputActions")]
     [SerializeField] InputActionReference move;
@@ -59,7 +63,8 @@ public class Player : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-
+        pierceText.gameObject.SetActive(false);
+        multishotText.gameObject.SetActive(false);
     }
 
     // Update is called once per frame
@@ -137,6 +142,7 @@ public class Player : MonoBehaviour
             {
                 newShot.GetComponent<Shot>().SetPiercing(true);
                 pierceShots -= 1;
+                UpdatePierceUI();
             }
         }
     }
@@ -152,6 +158,7 @@ public class Player : MonoBehaviour
             if (hasShield)
             {
                 hasShield = false;
+                SetShieldVisual(false);
             } else
             {
                 lifes = Mathf.Max(0, lifes - (other.CompareTag("KamikazeEnemy") ? 2 : 1));
@@ -164,9 +171,24 @@ public class Player : MonoBehaviour
         }
     }
 
+    public void SetShieldVisual(bool active)
+    {
+        shieldVisual.SetActive(active);
+    }
+
     public void ActivatePierce()
     {
         pierceShots = 3;
+        UpdatePierceUI();
+    }
+    private void UpdatePierceUI()
+    {
+        if (pierceText == null) return;
+
+        pierceText.gameObject.SetActive(pierceShots > 0);
+
+        if (pierceShots > 0)
+            pierceText.text = pierceShots.ToString();
     }
 
     public void ActivateMultishot()
@@ -178,16 +200,43 @@ public class Player : MonoBehaviour
     IEnumerator MultishotTimer()
     {
         hasMultishot = true;
-        yield return new WaitForSeconds(multishotDuration);
+        multishotTimeRemaining = multishotDuration;
+        UpdateMultishotUI();
+
+        while (multishotTimeRemaining > 0)
+        {
+            UpdateMultishotUI();
+            yield return null;
+            multishotTimeRemaining -= Time.deltaTime;
+        }
         hasMultishot = false;
+        multishotTimeRemaining = 0;
+
+        UpdateMultishotUI();
+    }
+
+    private void UpdateMultishotUI()
+    {
+        if (multishotText == null) return;
+
+        multishotText.gameObject.SetActive(hasMultishot);
+
+        if (hasMultishot)
+            multishotText.text = multishotTimeRemaining.ToString("F1") + " s";
     }
 
     public void CancelActivePowerUp()
     {
         hasShield = false;
+        SetShieldVisual(false);
+
         pierceShots = 0;
+        UpdatePierceUI();
+
         hasMultishot = false;
         StopCoroutine(nameof(MultishotTimer));
+        multishotTimeRemaining = 0;
+        UpdateMultishotUI();
     }
 
     private void GameOver()

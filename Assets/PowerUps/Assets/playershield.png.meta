@@ -1,0 +1,1003 @@
+fileFormatVersion: 2
+guid: 4e858f06919238743811d732ee886aee
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6607679697511860586
+    second: playershield_0
+  - first:
+      213: -85166503808148603
+    second: playershield_1
+  - first:
+      213: 2313902044134083996
+    second: playershield_2
+  - first:
+      213: 4729942471428109526
+    second: playershield_3
+  - first:
+      213: -2499828569301323833
+    second: playershield_4
+  - first:
+      213: -2494328747805327397
+    second: playershield_5
+  - first:
+      213: -8589383358007937280
+    second: playershield_6
+  - first:
+      213: -8968358070794669953
+    second: playershield_7
+  - first:
+      213: 5928886808117861066
+    second: playershield_8
+  - first:
+      213: -8104733163370805052
+    second: playershield_9
+  - first:
+      213: -7576806825969262538
+    second: playershield_10
+  - first:
+      213: -1134256908426688086
+    second: playershield_11
+  - first:
+      213: 7875874054928684517
+    second: playershield_12
+  - first:
+      213: -5967925324026782055
+    second: playershield_13
+  - first:
+      213: -7668003836020003001
+    second: playershield_14
+  - first:
+      213: 6441877681678738119
+    second: playershield_15
+  - first:
+      213: -6336194509375336894
+    second: playershield_16
+  - first:
+      213: -1498398476009412415
+    second: playershield_17
+  - first:
+      213: -4246497441421138049
+    second: playershield_18
+  - first:
+      213: -5756277359782379544
+    second: playershield_19
+  - first:
+      213: -5788539764345757127
+    second: playershield_20
+  - first:
+      213: -5278658483600148426
+    second: playershield_21
+  - first:
+      213: 6221032110341721889
+    second: playershield_22
+  - first:
+      213: -7848708193322935976
+    second: playershield_23
+  - first:
+      213: 4011593258849615601
+    second: playershield_24
+  - first:
+      213: 3589625397244788614
+    second: playershield_25
+  - first:
+      213: -3563090925816626866
+    second: playershield_26
+  - first:
+      213: 4034854205819639854
+    second: playershield_27
+  - first:
+      213: 1814924002202800462
+    second: playershield_28
+  - first:
+      213: 7168867971864295549
+    second: playershield_29
+  - first:
+      213: 3005833068158266301
+    second: playershield_30
+  - first:
+      213: -59053388073926497
+    second: playershield_31
+  - first:
+      213: 7366233517847261783
+    second: playershield_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: playershield_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1292
+        height: 1218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 696be38f25ecc44a0800000000000000
+      internalID: -6607679697511860586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_1
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 1083
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58bd0c9148d61def0800000000000000
+      internalID: -85166503808148603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_2
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 1057
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9d89a946a1ac1020800000000000000
+      internalID: 2313902044134083996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_3
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 1045
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d471811e9124a140800000000000000
+      internalID: 4729942471428109526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_4
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 1026
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cfeb6f2923de4dd0800000000000000
+      internalID: -2499828569301323833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_5
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1001
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdfb40a283d526dd0800000000000000
+      internalID: -2494328747805327397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_6
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 993
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 007f84a28516cc880800000000000000
+      internalID: -8589383358007937280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_7
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 1001
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f70b6cbd9ddf98380800000000000000
+      internalID: -8968358070794669953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 968
+        width: 7
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca5d5fa323a74250800000000000000
+      internalID: 5928886808117861066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_9
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 971
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c884fde024368f80800000000000000
+      internalID: -8104733163370805052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_10
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 977
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 630e85ed556c9d690800000000000000
+      internalID: -7576806825969262538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_11
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 934
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa9c131f95f4240f0800000000000000
+      internalID: -1134256908426688086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_12
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 918
+        width: 42
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e55dbb89b9bc4d60800000000000000
+      internalID: 7875874054928684517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_13
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 918
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99e5357898bad2da0800000000000000
+      internalID: -5967925324026782055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_14
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 878
+        width: 62
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74fe1b15327c59590800000000000000
+      internalID: -7668003836020003001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_15
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 803
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c26af6fe95266950800000000000000
+      internalID: 6441877681678738119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 750
+        width: 5
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24e07e01aa05118a0800000000000000
+      internalID: -6336194509375336894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 5
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c8e871668e943be0800000000000000
+      internalID: -1498398476009412415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_18
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 640
+        width: 11
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f77ec7073196115c0800000000000000
+      internalID: -4246497441421138049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_19
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 586
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ef3c854d389d10b0800000000000000
+      internalID: -5756277359782379544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_20
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 386
+        width: 42
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 932a2f9d0c9faafa0800000000000000
+      internalID: -5788539764345757127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_21
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 349
+        width: 52
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6383962a3107eb6b0800000000000000
+      internalID: -5278658483600148426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_22
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 334
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f87317ebb855650800000000000000
+      internalID: 6221032110341721889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_23
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 271
+        width: 34
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 859d94f7b79c31390800000000000000
+      internalID: -7848708193322935976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_24
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 260
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe351980da0ca730800000000000000
+      internalID: 4011593258849615601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_25
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 288
+        width: 10
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ffe77b749e0d130800000000000000
+      internalID: 3589625397244788614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_26
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 207
+        width: 18
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4148485eab5d8ec0800000000000000
+      internalID: -3563090925816626866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_27
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 241
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28de5ac58eaef730800000000000000
+      internalID: 4034854205819639854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_28
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 145
+        width: 64
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e41d0ad93c7ef2910800000000000000
+      internalID: 1814924002202800462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_29
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 180
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7875a8207fec7360800000000000000
+      internalID: 7168867971864295549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_30
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 97
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbb22b9ff3dd6b920800000000000000
+      internalID: 3005833068158266301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_31
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 103
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f900215a1433e2ff0800000000000000
+      internalID: -59053388073926497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playershield_32
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 79
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 752bcd34b5e1a3660800000000000000
+      internalID: 7366233517847261783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      playershield_0: -6607679697511860586
+      playershield_1: -85166503808148603
+      playershield_10: -7576806825969262538
+      playershield_11: -1134256908426688086
+      playershield_12: 7875874054928684517
+      playershield_13: -5967925324026782055
+      playershield_14: -7668003836020003001
+      playershield_15: 6441877681678738119
+      playershield_16: -6336194509375336894
+      playershield_17: -1498398476009412415
+      playershield_18: -4246497441421138049
+      playershield_19: -5756277359782379544
+      playershield_2: 2313902044134083996
+      playershield_20: -5788539764345757127
+      playershield_21: -5278658483600148426
+      playershield_22: 6221032110341721889
+      playershield_23: -7848708193322935976
+      playershield_24: 4011593258849615601
+      playershield_25: 3589625397244788614
+      playershield_26: -3563090925816626866
+      playershield_27: 4034854205819639854
+      playershield_28: 1814924002202800462
+      playershield_29: 7168867971864295549
+      playershield_3: 4729942471428109526
+      playershield_30: 3005833068158266301
+      playershield_31: -59053388073926497
+      playershield_32: 7366233517847261783
+      playershield_4: -2499828569301323833
+      playershield_5: -2494328747805327397
+      playershield_6: -8589383358007937280
+      playershield_7: -8968358070794669953
+      playershield_8: 5928886808117861066
+      playershield_9: -8104733163370805052
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

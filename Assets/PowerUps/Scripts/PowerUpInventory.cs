@@ -99,6 +99,7 @@ public class PowerUpInventory : MonoBehaviour
         {
             player.CancelActivePowerUp();
             player.hasShield = true;
+            player.SetShieldVisual(true);
             shieldStored = false;
             UpdateIcons();
         }
