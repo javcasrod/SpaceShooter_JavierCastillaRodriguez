@@ -42,6 +42,14 @@ public class Player : MonoBehaviour
     [SerializeField] InputActionReference shot;
     [SerializeField] InputActionReference bomb;
 
+    [Header("Sounds")]
+    [SerializeField] private AudioSource audioSource;
+    [SerializeField] private AudioClip playerShootSound;
+    [SerializeField] private AudioClip playerDamageSound;
+    [SerializeField] private AudioClip powerUpPickupSound;
+    [SerializeField] private AudioClip shieldHitSound;
+    [SerializeField] private AudioClip powerUpActivateSound;
+
     private void Awake()
     {
         
@@ -132,6 +140,7 @@ public class Player : MonoBehaviour
 
     private void Shot()
     {
+        audioSource.PlayOneShot(playerShootSound, 0.3f);
         if (hasMultishot)
         {
             Instantiate(shotPrefab, shotPosition.position, Quaternion.Euler(0, 0, 20));
@@ -160,12 +169,14 @@ public class Player : MonoBehaviour
             Destroy(other.gameObject);
             if (hasShield)
             {
+                PlayShieldHitSound();
                 hasShield = false;
                 SetShieldVisual(false);
             } else
             {
                 lifes = Mathf.Max(0, lifes - (other.CompareTag("KamikazeEnemy") ? 2 : 1));
                 UpdateLifesUI();
+                audioSource.PlayOneShot(playerDamageSound);
             }
         }
 
@@ -258,4 +269,21 @@ public class Player : MonoBehaviour
         gameOverPanel.SetActive(true);
     }
 
+    public void PlayPowerUpPickupSound()
+    {
+        if (audioSource != null && powerUpPickupSound != null)
+            audioSource.PlayOneShot(powerUpPickupSound, 0.5f);
+    }
+
+    public void PlayShieldHitSound()
+    {
+        if (audioSource != null && shieldHitSound != null)
+            audioSource.PlayOneShot(shieldHitSound, 0.1f);
+    }
+
+    public void PlayPowerUpActivateSound()
+    {
+        if (audioSource != null && powerUpActivateSound != null)
+            audioSource.PlayOneShot(powerUpActivateSound);
+    }
 }

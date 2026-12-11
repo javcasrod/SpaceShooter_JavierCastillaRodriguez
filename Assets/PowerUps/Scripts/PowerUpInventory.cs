@@ -65,6 +65,7 @@ public class PowerUpInventory : MonoBehaviour
     {
         if (shieldStored) return false;
         shieldStored = true;
+        player.PlayPowerUpPickupSound();
         UpdateIcons();
         return true;
     }
@@ -73,6 +74,7 @@ public class PowerUpInventory : MonoBehaviour
     {
         if (pierceStored) return false;
         pierceStored = true;
+        player.PlayPowerUpPickupSound();
         UpdateIcons();
         return true;
     }
@@ -81,6 +83,7 @@ public class PowerUpInventory : MonoBehaviour
     {
         if (healStored) return false;
         healStored = true;
+        player.PlayPowerUpPickupSound();
         UpdateIcons();
         return true;
     }
@@ -89,6 +92,7 @@ public class PowerUpInventory : MonoBehaviour
     {
         if (multishotStored) return false;
         multishotStored = true;
+        player.PlayPowerUpPickupSound();
         UpdateIcons();
         return true;
     }
@@ -100,6 +104,7 @@ public class PowerUpInventory : MonoBehaviour
             player.CancelActivePowerUp();
             player.hasShield = true;
             player.SetShieldVisual(true);
+            player.PlayPowerUpActivateSound();
             shieldStored = false;
             UpdateIcons();
         }
@@ -111,6 +116,7 @@ public class PowerUpInventory : MonoBehaviour
         {
             player.CancelActivePowerUp();
             player.ActivatePierce();
+            player.PlayPowerUpActivateSound();
             pierceStored = false;
             UpdateIcons();
         }
@@ -122,6 +128,7 @@ public class PowerUpInventory : MonoBehaviour
         {
             player.lifes++;
             healStored = false;
+            player.PlayPowerUpActivateSound();
             UpdateIcons();
             player.UpdateLifesUI();
         }
@@ -133,6 +140,7 @@ public class PowerUpInventory : MonoBehaviour
         {
             player.CancelActivePowerUp();
             player.ActivateMultishot();
+            player.PlayPowerUpActivateSound();
             multishotStored = false;
             UpdateIcons();
         }
