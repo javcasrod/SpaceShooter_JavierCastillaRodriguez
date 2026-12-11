@@ -11,6 +11,12 @@ public class EnemyBase : MonoBehaviour
     [SerializeField] protected GameObject spawnPoint;
     [SerializeField] protected bool canShot = true;
 
+    [Header("Sounds")]
+    [SerializeField] protected AudioSource audioSource;
+    [SerializeField] protected AudioClip enemyShootSound;
+    [SerializeField] protected AudioClip enemyDeathSound;
+
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     protected virtual void Start()
     {
@@ -51,6 +57,7 @@ public class EnemyBase : MonoBehaviour
 
     private void Die()
     {
+        PlayEnemyDeathSound();
         LevelManager.Instance?.RegisterEnemyDefeated();
         Destroy(gameObject);
     }
@@ -60,8 +67,21 @@ public class EnemyBase : MonoBehaviour
         yield return new WaitForSeconds(0.5f);
         while (true)
         {
+            PlayEnemyShootSound();
             Instantiate(shotPrefab, spawnPoint.transform.position, Quaternion.identity);
             yield return new WaitForSeconds(2f);
         }
+    }
+
+    protected void PlayEnemyShootSound()
+    {
+        if (audioSource != null && enemyShootSound != null)
+            audioSource.PlayOneShot(enemyShootSound, 0.5f);
+    }
+
+    protected void PlayEnemyDeathSound()
+    {
+        if (enemyDeathSound != null)
+            AudioSource.PlayClipAtPoint(enemyDeathSound, transform.position);
     }
 }

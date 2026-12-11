@@ -112,9 +112,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BurstEnemy
   speed: -1
-  lifetime: 10
+  lifetime: 11
   shotPrefab: {fileID: 3880302871624217833, guid: b7a6c4944820e2847877f5a414a1b203, type: 3}
   spawnPoint: {fileID: 6469122534980589165}
   canShot: 1
+  audioSource: {fileID: 8957855524706460050}
+  enemyShootSound: {fileID: 8300000, guid: e442df5ae01d1324dbf838ea91a04351, type: 3}
+  enemyDeathSound: {fileID: 8300000, guid: 9cb581d430d70e94c90e99150b7143a0, type: 3}
   shotInterval: 0.15
   burstCooldown: 4
+--- !u!82 &8957855524706460050 stripped
+AudioSource:
+  m_CorrespondingSourceObject: {fileID: 2277803165394039860, guid: 291ed5b87e457a34fb73e9719bce9e03, type: 3}
+  m_PrefabInstance: {fileID: 7191355571939071398}
+  m_PrefabAsset: {fileID: 0}

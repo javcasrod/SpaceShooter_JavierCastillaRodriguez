@@ -140,5 +140,13 @@ MonoBehaviour:
   shotPrefab: {fileID: 3880302871624217833, guid: b7a6c4944820e2847877f5a414a1b203, type: 3}
   spawnPoint: {fileID: 1925246831973543733}
   canShot: 0
+  audioSource: {fileID: 4549087811594262730}
+  enemyShootSound: {fileID: 8300000, guid: 0038f77716fa3d040a8cd08185e78b16, type: 3}
+  enemyDeathSound: {fileID: 8300000, guid: 9cb581d430d70e94c90e99150b7143a0, type: 3}
   horizontalSpeed: -5
   changeDirectionTime: 0.2
+--- !u!82 &4549087811594262730 stripped
+AudioSource:
+  m_CorrespondingSourceObject: {fileID: 2277803165394039860, guid: 291ed5b87e457a34fb73e9719bce9e03, type: 3}
+  m_PrefabInstance: {fileID: 2359317388596407550}
+  m_PrefabAsset: {fileID: 0}

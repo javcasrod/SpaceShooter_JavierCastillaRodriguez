@@ -10,6 +10,10 @@ public class BurstEnemy : EnemyBase
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     protected override void Start()
     {
+        if (lifetime > 0)
+        {
+            Destroy(gameObject, lifetime);
+        }
         StartCoroutine(ShootBurst());
     }
 
@@ -19,6 +23,7 @@ public class BurstEnemy : EnemyBase
         {
             for (int i = 0; i < 3; i++)
             {
+                PlayEnemyShootSound();
                 Instantiate(shotPrefab, spawnPoint.transform.position, Quaternion.identity);
                 yield return new WaitForSeconds(shotInterval);
             }
