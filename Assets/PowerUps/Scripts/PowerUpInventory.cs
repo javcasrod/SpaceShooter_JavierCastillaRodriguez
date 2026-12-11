@@ -123,6 +123,7 @@ public class PowerUpInventory : MonoBehaviour
             player.lifes++;
             healStored = false;
             UpdateIcons();
+            player.UpdateLifesUI();
         }
     }
 

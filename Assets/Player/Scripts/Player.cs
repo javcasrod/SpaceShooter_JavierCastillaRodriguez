@@ -2,12 +2,15 @@ using System.Collections;
 using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.UI;
 
 public class Player : MonoBehaviour
 {
     [Header("Lifes")]
     [SerializeField] public int lifes = 3;
-    [SerializeField] private TextMeshProUGUI lifesText;
+    [SerializeField] private Image[] hearts;
+    [SerializeField] private Sprite heartFull;
+    [SerializeField] private Sprite heartEmpty;
 
     [Header("GameOver")]
     [SerializeField] private GameObject gameOverPanel;
@@ -63,6 +66,7 @@ public class Player : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        UpdateLifesUI();
         pierceText.gameObject.SetActive(false);
         multishotText.gameObject.SetActive(false);
     }
@@ -70,7 +74,6 @@ public class Player : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        lifesText.text = "Vidas: " + lifes;
         if (mustShot)
         {
             mustShot = false;
@@ -162,12 +165,21 @@ public class Player : MonoBehaviour
             } else
             {
                 lifes = Mathf.Max(0, lifes - (other.CompareTag("KamikazeEnemy") ? 2 : 1));
+                UpdateLifesUI();
             }
         }
 
         if (lifes <= 0)
         {
             GameOver();
+        }
+    }
+
+    public void UpdateLifesUI()
+    {
+        for (int i = 0; i < hearts.Length; i++)
+        {
+            hearts[i].sprite = i < lifes ? heartFull : heartEmpty;
         }
     }
 
